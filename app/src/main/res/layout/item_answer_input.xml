@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="horizontal"
+    android:layout_marginBottom="8dp"
+    android:background="@drawable/bg_answer_input"
+    android:padding="8dp">
+
+    <EditText
+        android:id="@+id/etAnswerText"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:hint="Réponse"
+        android:inputType="text"
+        android:background="@android:color/transparent"/>
+
+    <CheckBox
+        android:id="@+id/cbCorrectAnswer"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Correct"
+        android:layout_marginStart="8dp"/>
+
+    <ImageButton
+        android:id="@+id/btnRemoveAnswer"
+        android:layout_width="48dp"
+        android:layout_height="48dp"
+        android:src="@android:drawable/ic_delete"
+        android:background="?attr/selectableItemBackgroundBorderless"
+        android:contentDescription="Supprimer"/>
+
+</LinearLayout>
+

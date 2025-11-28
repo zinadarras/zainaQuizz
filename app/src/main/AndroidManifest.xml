@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <application
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.MyApplication">
+
+        <!-- MainActivity - Point d'entrée de l'application -->
+        <activity
+            android:name=".MainActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <activity
+            android:name="ManageQuizzesActivity"
+            android:label="Mes Quiz"
+            android:parentActivityName=".MainActivity" />
+
+        <activity
+            android:name="CreateQuizActivity"
+            android:label="Créer un Quiz"
+            android:parentActivityName="ManageQuizzesActivity" />
+
+        <activity
+            android:name="EditQuizActivity"
+            android:label="Modifier le Quiz"
+            android:parentActivityName="ManageQuizzesActivity" />
+
+        <activity
+            android:name="QuizDetailsActivity"
+            android:label="Détails du Quiz"
+            android:parentActivityName="ManageQuizzesActivity" />
+
+        <activity
+            android:name="AddQuestionActivity"
+            android:label="Ajouter une Question"
+            android:parentActivityName="EditQuizActivity" />
+
+        <activity
+            android:name="QuizStatisticsActivity"
+            android:label="Statistiques"
+            android:parentActivityName="ManageQuizzesActivity" />
+
+        <!-- Activités Étudiant -->
+        <activity
+            android:name="AvailableQuizzesActivity"
+            android:label="Quiz Disponibles"
+            android:parentActivityName=".MainActivity" />
+
+        <activity
+            android:name="TakeQuizActivity"
+            android:label="Passer le Quiz"
+            android:parentActivityName="AvailableQuizzesActivity"
+            android:screenOrientation="portrait" />
+
+        <activity
+            android:name="QuizResultActivity"
+            android:label="Résultats"
+            android:parentActivityName="AvailableQuizzesActivity" />
+
+    </application>
+
+</manifest>
